@@ -1,0 +1,20 @@
+{
+  "name": "global-microfinance",
+  "version": "1.0.0",
+  "description": "Global Micro-Finance — fast, affordable loans for East Africa. Clone of LendFlow Africa rebranded for Global Microfinance, with SQLite database and admin dashboard.",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/smoke.js",
+    "test:security": "node test/security.js",
+    "assets": "python scripts/prepare-assets.py"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "keywords": ["microfinance", "loans", "kenya", "mpesa", "sacco"],
+  "license": "UNLICENSED",
+  "private": true
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Microfinance | Fast, Affordable Loans for East Africa</title>
+<meta name="description" content="Global Micro-Finance: personal, business and agri loans in Kenya. Acquire shares of KSh 1,000–25,000 and unlock a loan limit of 20× your shares at 7.5% interest. Apply online, get funded to M-Pesa, Airtel Money or your bank.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#16305c">
+<meta name="color-scheme" content="light">
+<link rel="canonical" id="canonicalLink" href="/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Global Microfinance">
+<meta property="og:title" content="Global Microfinance | Fast, Affordable Loans">
+<meta property="og:description" content="Shares from KSh 1,000 unlock loans up to 20× your shares. Transparent 7.5% interest, monthly repayment, funded to M-Pesa / Airtel Money / bank.">
+<meta property="og:image" content="/assets/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Global Microfinance | Fast, Affordable Loans">
+<meta name="twitter:description" content="Shares from KSh 1,000 unlock loans up to 20× your shares. 7.5% interest, monthly repayment, funded to M-Pesa / Airtel Money / bank.">
+<meta name="twitter:image" content="/assets/hero.webp">
+<!-- Analytics (GA4) / error monitoring (Sentry): add the production IDs here before launch, e.g.
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800;900&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=20261212">
+<link rel="preload" as="image" href="/assets/logo.svg">
+<link rel="preload" as="image" href="/assets/hero.webp" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FinancialService","name":"Global Micro-Finance","description":"Fast, affordable personal, business and agri loans in Kenya. Shares of KSh 1,000-25,000 unlock a loan limit of 20x your shares at 7.5% interest.","email":"globalmicrofinance34@gmail.com","telephone":"+254750318533","areaServed":["Kenya","East Africa","Central Africa","Sub-Saharan Africa"],"url":"/"}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div id="app" class="min-h-screen">
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="/" class="logo" aria-label="Global Microfinance home">
+        <img src="/assets/logo.svg" alt="" width="38" height="38">
+        <span class="logo-word">Global<span class="leaf">Micro</span>finance<span class="sub">East Africa</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <div class="nav-dropdown">
+          <a href="/loans" class="nav-link" aria-haspopup="true">Loans ▾</a>
+          <div class="dropdown-panel">
+            <div class="card">
+              <div class="dropdown-grid" id="loanDropdown"></div>
+            </div>
+          </div>
+        </div>
+        <a href="/payments" class="nav-link">Payments</a>
+        <a href="/investments" class="nav-link">Investments</a>
+        <a href="/about" class="nav-link">About</a>
+        <a href="/terms" class="nav-link">Terms</a>
+      </nav>
+      <div class="header-actions" id="headerActions">
+        <a href="/auth?mode=signin" class="btn btn-ghost btn-sm" id="signInLink">Sign in</a>
+        <a href="/apply" class="btn btn-primary btn-sm pulse-cta">Apply for a loan</a>
+        <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+      <a href="/loans">Loans</a>
+      <a href="/loans/personal">Personal Loan</a>
+      <a href="/loans/business">Business Loan</a>
+      <a href="/loans/agri">Agri Loan</a>
+      <a href="/loans/civil-servant">Civil Servant Loan</a>
+      <a href="/payments">Payments</a>
+      <a href="/investments">Investments</a>
+      <a href="/about">About</a>
+      <a href="/terms">Terms &amp; Conditions</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/auth?mode=signin">Sign in</a>
+      <a href="/apply">Apply for a loan</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="view"><div class="spinner" role="status" aria-label="Loading"></div></div>
+    <noscript><div class="container" style="padding:3rem 0"><div class="alert alert-warn">This website needs JavaScript enabled to show loans and the application form. Please enable JavaScript, or call us on <a href="tel:+254750318533"><b>+254 750 318 533</b></a> / <a href="tel:+254707345560"><b>+254 707 345 560</b></a>.</div></div></noscript>
+  </main>
+
+  <a class="whatsapp-fab" href="https://wa.me/254750318533?text=Hello%20Global%20Microfinance%2C%20I%20would%20like%20to%20apply%20for%20a%20loan." target="_blank" rel="noopener" aria-label="Chat with customer care on WhatsApp" title="Chat with customer care on WhatsApp">✆</a>
+
+  <div id="cookieBanner" class="cookie-banner hidden" role="region" aria-label="Cookie consent">
+    <p><b>Cookies &amp; privacy.</b> We use essential cookies to keep you signed in and secure. No marketing trackers are loaded unless you opt in. See our <a href="/privacy">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-outline btn-sm" id="cookieDecline">Essential only</button>
+      <button type="button" class="btn btn-primary btn-sm" id="cookieAccept">Accept all</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="/" class="logo">
+            <img src="/assets/logo.svg" alt="" width="38" height="38">
+            <span class="logo-word">Global<span class="leaf">Micro</span>finance<span class="sub">East Africa</span></span>
+          </a>
+          <p class="mt2 small" style="color:#b9cbe4;max-width:22rem">Global Micro-Finance is a digital financial institution providing fast, affordable and transparent credit to individuals and small businesses across East, Central and Sub-Saharan Africa.</p>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <a href="/loans">Loans</a>
+          <a href="/payments">Payments</a>
+          <a href="/investments">Investments</a>
+          <a href="/apply">Apply now</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="/about">About us</a>
+          <a href="/terms">Terms &amp; Conditions</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/loans">Loan requirements</a>
+          <a href="/auth?mode=signup">Create an account</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="tel:+254750318533">+254 750 318 533</a>
+          <a href="tel:+254707345560">+254 707 345 560</a>
+          <a href="mailto:globalmicrofinance34@gmail.com">globalmicrofinance34@gmail.com</a>
+          <a href="https://wa.me/254750318533" target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Representative example: shares of KSh 10,000 unlock a loan limit of KSh 200,000 (20× shares). Loan interest 7.5% on the principal, repaid monthly. Shares earn 25.5% per annum. See our <a href="/terms" style="color:#dbe7f5;text-decoration:underline">Terms &amp; Conditions</a> and <a href="/privacy" style="color:#dbe7f5;text-decoration:underline">Privacy Policy</a>. © 2026 Global Micro-Finance. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="/app.js?v=20261212" defer></script>
+</body>
+</html>
